@@ -1,0 +1,16 @@
+/* Kestrel Courier page shell: the game canvas fills the window, letterboxed by the sky. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; height: 100%; overflow: hidden;
+  background: #0b2239;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+#stage { position: fixed; inset: 0; }
+#sky-canvas {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  display: block; cursor: crosshair;
+}
+#vignette {
+  position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(ellipse at center, transparent 62%, rgba(4, 18, 32, 0.34) 100%);
+}
